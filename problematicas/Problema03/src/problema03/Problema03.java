@@ -29,4 +29,4 @@ public class Problema03 {
         System.out.printf("%s", reporte);
     }
 }
-        
+            
