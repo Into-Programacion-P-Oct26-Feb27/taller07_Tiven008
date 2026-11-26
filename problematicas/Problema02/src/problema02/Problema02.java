@@ -15,6 +15,20 @@ public class Problema02 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+
+            int n = 1;
+            int resultado;
+            String reporte = "";
+
+        while (n <= 10) {
+            resultado = n * (n + 1);
+            reporte = String.format("%s%d\n", reporte, resultado);
+            n++;
+        }
+
+        System.out.printf("%s", reporte);
     }
-    
 }
+        
+
+    
