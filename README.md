@@ -1,5 +1,5 @@
 # Taller07
-##Integrantes : Steeven Briceño, Cristian Leon
+## Integrantes : Steeven Briceño, Cristian Leon
 ## Parte 1
 
 ### Taller 7 (Laboratorio): Construcción de programas usando estructuras de control repetitivas (while)
